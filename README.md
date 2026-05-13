@@ -26,7 +26,7 @@ echo 'experimental-features = nix-command flakes' >> ~/.config/nix/nix.conf
 For interactive development in the browser via the WASM backend
 
 ```bash
-$ nix develop .#wasm --command bash -c 'make repl'
+$ nix develop .#wasm --command bash -c 'make repl
 ```
 
 ```

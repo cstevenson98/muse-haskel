@@ -41,6 +41,9 @@ executable app
     options, warnings
   main-is:
     Main.hs
+  other-modules:
+    Greeting
+    Music
   build-depends: 
     base < 5, miso >= 1.9
   hs-source-dirs:
